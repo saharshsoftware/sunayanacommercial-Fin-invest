@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter, Manrope } from "next/font/google";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { OrganizationSchema } from "@/components/OrganizationSchema";
 import { lspNames } from "@/lib/site";
 import "./globals.css";
 
@@ -84,6 +85,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} ${manrope.variable} h-full`}>
       <body className="flex min-h-full flex-col antialiased">
+        <OrganizationSchema />
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
