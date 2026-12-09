@@ -71,6 +71,9 @@ export const metadata: Metadata = {
     template: "%s | Sunayana Commercial Private Limited",
   },
   description: `Sunayana Commercial Private Limited is an RBI-registered NBFC lending through its digital lending partners, ${lspNames}.`,
+  verification: {
+    google: "j2ynmi-JEl6AfEDJ7VWDBt1rduxDbzG0d-Df5SDl9Lg",
+  },
 };
 
 export default function RootLayout({
