@@ -23,8 +23,7 @@ const organizationSchema = {
   },
   address: {
     "@type": "PostalAddress",
-    streetAddress:
-      "609, 6th Floor, Inizio, Cardinal Gracious Road, Opp. P&G Plaza, Andheri (E)",
+    streetAddress: "Cardinal Gracias Road, Andheri East",
     addressLocality: "Mumbai",
     addressRegion: "Maharashtra",
     postalCode: "400099",

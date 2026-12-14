@@ -2,7 +2,7 @@ export const site = {
   brandName: "Sunayana Commercial Private Limited",
   legalName: "Sunayana Commercial Private Limited",
   registeredOffice:
-    "CARDINAL GRACIOUS ROAD, OPP. P AND G PLAZA, ANDHERI (E), Mumbai City, MUMBAI, Maharashtra, India, 400099",
+    "Cardinal Gracias Road, Andheri East, Mumbai - 400099, India",
   // gstin: "", // Add the GSTIN once obtained, then restore the footer display.
   rbiRegistrationNumber: "N-05.06707 dated 04 Oct 2007",
   rbiRegistration:
